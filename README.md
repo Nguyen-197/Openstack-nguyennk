@@ -1,0 +1,2 @@
+# Openstack-nguyennk
+Study openstack
